@@ -6,6 +6,11 @@ Each topic is a standalone `<canvas>` page with adjustable parameters and live n
 交互式大学物理模拟与可视化前端，使用 Vue 3 + Vue Router + Vite 构建。
 每个知识点都是一个独立的 `<canvas>` 模拟页面，可调节参数、实时观察物理过程。
 
+## User Manual / 用户手册
+
+See [`document.pdf`](document.pdf) for the user manual (20 pages, Chinese).
+使用说明请参见 [`document.pdf`](document.pdf)（共 20 页，中文）。
+
 ## Getting Started / 运行
 
 ```bash
